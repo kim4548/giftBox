@@ -13,6 +13,7 @@
 <main>
   <section id="sealed" hidden>
     <h1 id="title"></h1>
+    <p id="stage"></p>
     <button id="box" type="button" aria-label="선물 상자 두드리기">
       <svg viewBox="0 0 300 290" aria-hidden="true">
         <g>
@@ -39,7 +40,16 @@
         </g>
       </svg>
     </button>
+    <div id="meter">
+      <p><span id="count"></span><span id="time"></span></p>
+      <div><i id="bar"></i></div>
+    </div>
+    <div id="verse" hidden>
+      <h2 id="ref" tabindex="-1"></h2>
+      <div id="slots"></div>
+    </div>
     <p id="hint" aria-live="polite"></p>
+    <div id="cards" hidden></div>
   </section>
 
   <section id="opened" tabindex="-1" hidden>
@@ -61,6 +71,7 @@
 <canvas id="confetti" aria-hidden="true"></canvas>
 <script src="lib/JsBarcode.all.min.js"></script>
 <script src="js/codec.js"></script>
+<script src="js/verses.js"></script>
 <script src="js/gift.js"></script>
 </body>
 </html>
