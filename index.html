@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>선물이 도착했어요</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <section id="sealed" hidden>
+    <h1 id="title"></h1>
+    <button id="box" type="button" aria-label="선물 상자 두드리기">
+      <svg viewBox="0 0 300 290" aria-hidden="true">
+        <g>
+          <rect x="24" y="126" width="252" height="156" fill="#2B4C9B"/>
+          <path d="M24 126h74v66H24z" fill="#E77FA3"/>
+          <path d="M24 192h46v90H24z" fill="#F2B632"/>
+          <path d="M70 192h64v42H70z" fill="#E4572E"/>
+          <path d="M166 126h52v88h-52z" fill="#F2B632"/>
+          <path d="M218 126h58v50h-58z" fill="#E4572E"/>
+          <path d="M166 214h70v68h-70z" fill="#E77FA3"/>
+          <rect x="134" y="126" width="32" height="156" fill="#fff"/>
+          <rect x="24" y="126" width="252" height="12" fill="#17324A" opacity=".25"/>
+        </g>
+        <g id="lid">
+          <rect x="12" y="84" width="276" height="44" fill="#E4572E"/>
+          <path d="M12 84h62v44H12z" fill="#2B4C9B"/>
+          <path d="M196 84h44v44h-44z" fill="#E77FA3"/>
+          <path d="M240 84h48v44h-48z" fill="#F2B632"/>
+          <rect x="134" y="84" width="32" height="44" fill="#fff"/>
+          <path d="M150 80C120 20 62 14 60 46c-2 28 50 38 90 34z" fill="#fff"/>
+          <path d="M150 80c30-60 88-66 90-34 2 28-50 38-90 34z" fill="#fff"/>
+          <path d="M134 74c-24-28-54-36-56-24-2 14 28 24 56 24zM166 74c24-28 54-36 56-24 2 14-28 24-56 24z" fill="#17324A" opacity=".18"/>
+          <rect x="132" y="60" width="36" height="28" rx="8" fill="#fff" stroke="#17324A" stroke-opacity=".2" stroke-width="2"/>
+        </g>
+      </svg>
+    </button>
+    <p id="hint" aria-live="polite"></p>
+  </section>
+
+  <section id="opened" tabindex="-1" hidden>
+    <p id="message"></p>
+    <div class="voucher">
+      <div class="patches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <h2 id="product"></h2>
+      <img id="barcode" alt="">
+      <p>매장에서 이 바코드를 보여 주세요. 길게 누르면 사진으로 저장할 수 있어요.</p>
+    </div>
+  </section>
+
+  <section id="empty" hidden>
+    <h1>선물 정보를 찾지 못했어요</h1>
+    <p>카드에 있는 QR을 카메라로 다시 찍어 주세요.</p>
+  </section>
+  <noscript>선물을 열려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+</main>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="lib/JsBarcode.all.min.js"></script>
+<script src="js/codec.js"></script>
+<script src="js/gift.js"></script>
+</body>
+</html>
